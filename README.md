@@ -19,31 +19,32 @@
 
 ## 👋 About me
 
-|   |   |
-|:-:|---|
-| 🧠 | **Backend developer in London.** APIs, data models and business rules are my home ground. |
-| ⚙️ | **Node.js + TypeScript on PostgreSQL**, with Python and Java when they are the right tool. |
-| 🧪 | **Tests where it matters:** balances, ownership, idempotency and saved data come first. |
-| 🚀 | **CI/CD with GitHub Actions:** pipelines that test, build and deploy. |
-| 🏰 | **Builder of my own products.** THE VILAGE is my signature project. |
-| 🤖 | **AI-assisted, human-owned.** Claude and ChatGPT speed me up, and I own every decision and every line that ships. |
+<table>
+<tr><td align="center" width="48">🧠</td><td><b>Backend developer in London.</b> APIs, data models and business rules are my home ground.</td></tr>
+<tr><td align="center" width="48">⚙️</td><td><b>Node.js + TypeScript on PostgreSQL</b>, with Python and Java when they are the right tool.</td></tr>
+<tr><td align="center" width="48">🧪</td><td><b>Tests where it matters:</b> balances, ownership, idempotency and saved data come first.</td></tr>
+<tr><td align="center" width="48">🚀</td><td><b>CI/CD with GitHub Actions:</b> pipelines that test, build and deploy.</td></tr>
+<tr><td align="center" width="48">🏰</td><td><b>Builder of my own products.</b> THE VILAGE is my signature project.</td></tr>
+<tr><td align="center" width="48">🤖</td><td><b>AI-assisted, human-owned.</b> Claude and ChatGPT speed me up, and I own every decision and every line that ships.</td></tr>
+</table>
 
 ## 🧰 Tech stack
 
-<table>
-<tr><td width="150"><b>🖥️ Backend</b></td><td>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=light" alt="Node.js, TypeScript, Python, Java, Express, NestJS, Spring" height="40"></picture>
-</td></tr>
-<tr><td><b>🗄️ Data</b></td><td>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=dark"><img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=light" alt="PostgreSQL, Prisma, MySQL, SQLite, MongoDB" height="40"></picture>
-</td></tr>
-<tr><td><b>🧪 Quality & CI/CD</b></td><td>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=light" alt="Vitest, Jest, GitHub Actions, Docker, Git, Linux" height="40"></picture>
-</td></tr>
-<tr><td><b>🎨 Product</b></td><td>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=dark"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light" alt="React, Vite, Cloudflare" height="40"></picture>
-</td></tr>
-</table>
+<p align="center"><b>🖥️ Backend</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=light&perline=8" alt="Node.js, TypeScript, Python, Java, Express, NestJS, Spring"></picture>
+</p>
+
+<p align="center"><b>🗄️ Data</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=light&perline=8" alt="PostgreSQL, Prisma, MySQL, SQLite, MongoDB"></picture>
+</p>
+
+<p align="center"><b>🧪 Quality & CI/CD</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=light&perline=8" alt="Vitest, Jest, GitHub Actions, Docker, Git, Linux"></picture>
+</p>
+
+<p align="center"><b>🎨 Product</b><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light&perline=8" alt="React, Vite, Cloudflare"></picture>
+</p>
 
 ## 🚀 Featured backend work
 
