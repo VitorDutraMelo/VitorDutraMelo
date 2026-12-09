@@ -31,19 +31,19 @@
 ## 🧰 Tech stack
 
 <p align="center"><b>🖥️ Backend</b><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=light&perline=8" alt="Node.js, TypeScript, Python, Java, Express, NestJS, Spring"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cts%2Cpython%2Cjava%2Cexpress%2Cnestjs%2Cspring&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=light&perline=8" alt="Node.js, TypeScript, Python, Java, Express, NestJS, Spring"></picture>
 </p>
 
 <p align="center"><b>🗄️ Data</b><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=light&perline=8" alt="PostgreSQL, Prisma, MySQL, SQLite, MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cprisma%2Cmysql%2Csqlite%2Cmongodb&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=light&perline=8" alt="PostgreSQL, Prisma, MySQL, SQLite, MongoDB"></picture>
 </p>
 
 <p align="center"><b>🧪 Quality & CI/CD</b><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=light&perline=8" alt="Vitest, Jest, GitHub Actions, Docker, Git, Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest%2Cjest%2Cgithubactions%2Cdocker%2Cgit%2Clinux&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=light&perline=8" alt="Vitest, Jest, GitHub Actions, Docker, Git, Linux"></picture>
 </p>
 
 <p align="center"><b>🎨 Product</b><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light&perline=8" alt="React, Vite, Cloudflare"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Ccloudflare&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light&perline=8" alt="React, Vite, Cloudflare"></picture>
 </p>
 
 ## 🚀 Featured backend work
