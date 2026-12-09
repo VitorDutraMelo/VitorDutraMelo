@@ -106,16 +106,16 @@ def stats_card(name, s):
     t = THEMES[name]
     W, H = 600, 260
     items = [
-        ("CONTRIBUTIONS", fmt(s["contributions"]), "last 12 months"),
-        ("COMMITS", fmt(s["commits"]), "last 12 months"),
-        ("PULL REQUESTS", fmt(s["prs"]), "last 12 months"),
+        ("CONTRIBUTIONS", fmt(s["contributions"]), "public · 12 months"),
+        ("COMMITS", fmt(s["commits"]), "public · 12 months"),
+        ("PULL REQUESTS", fmt(s["prs"]), "public · 12 months"),
         ("CURRENT STREAK", f'{s["current"]}d', "days in a row"),
         ("LONGEST STREAK", f'{s["longest"]}d', "last 12 months"),
         ("PUBLIC REPOS", fmt(s["repos"]), f'{fmt(s["stars"])} stars'),
     ]
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="st">',
-        f'<title id="st">GitHub activity: {fmt(s["contributions"])} contributions in the last year, current streak {s["current"]} days.</title>',
+        f'<title id="st">GitHub activity: {fmt(s["contributions"])} public contributions in the last year, current streak {s["current"]} day{"" if s["current"] == 1 else "s"}.</title>',
         defs(t, W, H),
         background(t, W, H),
         f'<circle cx="34" cy="38" r="4" fill="{t["ok"]}"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>',
