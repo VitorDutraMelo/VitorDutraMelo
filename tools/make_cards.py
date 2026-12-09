@@ -37,7 +37,7 @@ def terminal(name):
         ("whoami", "backend developer · london, uk"),
         ("cat stack.txt", "node.js · typescript · python · postgresql · prisma"),
         ("ls ./focus", "apis/  data/  business-logic/  tests/  ci-cd/"),
-        ("open ./signature-product", "THE VILAGE — habits become quests"),
+        ("ls ./products", "the-vilage/  focus-coffee/"),
     ]
     slot = 4.0
     total = slot * len(lines)
@@ -224,8 +224,77 @@ def footer(name, base_uri, flame_uri):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------------------
+# "My Products": two cards of the same size, each in its own product identity.
+# ---------------------------------------------------------------------------
+COFFEE = {"dark": dict(accent="#4DA3FF", warm="#F5B82E"), "light": dict(accent="#1A8CFF", warm="#C98A0B")}
+
+
+def steam_and_ring(x, y, c_ring, c_steam, track):
+    """Pomodoro ring that empties over 25 s, with steam rising beside it."""
+    r = 26
+    circ = 2 * 3.14159 * r
+    out = [
+        f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{track}" stroke-width="6"/>',
+        f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{c_ring}" stroke-width="6" stroke-linecap="round" '
+        f'stroke-dasharray="{circ:.1f}" transform="rotate(-90 {x} {y})">'
+        f'<animate attributeName="stroke-dashoffset" values="0;{circ:.1f}" dur="25s" repeatCount="indefinite"/></circle>',
+    ]
+    for i, dx in enumerate((-8, 0, 8)):
+        out.append(
+            f'<path d="M{x+dx},{y+6} q-5,-8 0,-14 q5,-6 0,-12" fill="none" stroke="{c_steam}" stroke-width="2.4" stroke-linecap="round" opacity="0">'
+            f'<animate attributeName="opacity" values="0;0.9;0" dur="2.4s" begin="{i*0.8:.1f}s" repeatCount="indefinite"/>'
+            f'<animateTransform attributeName="transform" type="translate" values="0 6;0 -10" dur="2.4s" begin="{i*0.8:.1f}s" repeatCount="indefinite"/></path>'
+        )
+    return "".join(out)
+
+
+def product_card(name, key, art_uri, icon_uri, accent, warm, kicker, title, title_font, lines, facts, tech, deco):
+    t = THEMES[name]
+    W, H = 600, 500
+    ax, ay, aw, ah = 24, 24, 552, 250
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="{key}t">',
+        f'<title id="{key}t">{esc(title)}: {esc(" ".join(lines))}</title>',
+        defs(t, W, H),
+        background(t, W, H),
+        f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="16" fill="none" stroke="{accent}" stroke-width="1.5" '
+        f'stroke-dasharray="110 {2*(W+H)}" opacity="0.9"><animate attributeName="stroke-dashoffset" values="0;-{2*(W+H)+110}" dur="8s" repeatCount="indefinite"/></rect>',
+        f'<clipPath id="{key}a"><rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="10"/></clipPath>',
+        f'<image href="{art_uri}" x="{ax}" y="{ay}" width="{aw}" height="{ah}" preserveAspectRatio="xMidYMid slice" clip-path="url(#{key}a)"/>',
+        f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="10" fill="none" stroke="{accent}" stroke-opacity="0.5"/>',
+    ]
+    if key == "vilage":
+        out.append(pixel_corners(ax - 6, ay - 6, aw + 12, ah + 12, accent, 4))
+    y0 = ay + ah + 34
+    out += [
+        f'<text x="28" y="{y0}" font-family="{MONO}" font-size="11" letter-spacing="2.2" fill="{accent}">{esc(kicker)}</text>',
+        f'<image href="{icon_uri}" x="28" y="{y0+12}" width="40" height="40" style="image-rendering:auto"/>',
+        f'<text x="80" y="{y0+42}" font-family="{title_font}" font-size="28" font-weight="700" fill="{t["ink"]}">{esc(title)}</text>',
+        f'<text x="28" y="{y0+76}" font-family="{SANS}" font-size="14.5" fill="{t["muted"]}">{esc(lines[0])}</text>',
+        f'<text x="28" y="{y0+96}" font-family="{SANS}" font-size="14.5" fill="{t["muted"]}">{esc(lines[1])}</text>',
+    ]
+    x = 28
+    for f in facts:
+        w = len(f) * 11.5 * MONO_W + 20
+        out.append(f'<rect x="{x:.0f}" y="{y0+112}" width="{w:.0f}" height="24" rx="12" fill="{t["panel"]}" stroke="{warm}" stroke-opacity="0.6"/>')
+        out.append(f'<text x="{x+10:.0f}" y="{y0+128}" font-family="{MONO}" font-size="11.5" fill="{t["ink"]}">{esc(f)}</text>')
+        x += w + 8
+    out.append(f'<text x="28" y="{H-22}" font-family="{MONO}" font-size="11" fill="{t["faint"]}">{esc(tech)}</text>')
+    out.append(deco)
+    out.append("</svg>")
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     src, out = sys.argv[1], sys.argv[2]
+    fc_src = src.replace("the-vilage", "focus-coffee")
+    fc_art = Image.open(f"{fc_src}/banner.jpg").convert("RGB")
+    fc_art.thumbnail((1104, 552))
+    fc_art_uri = data_uri(fc_art, "JPEG", quality=82, optimize=True, progressive=True)
+    fc_logo = Image.open(f"{fc_src}/logo.png")
+    fc_logo.thumbnail((80, 80))
+    fc_logo_uri = data_uri(fc_logo)
     art = Image.open(f"{src}/key-art.jpg").convert("RGB")
     art.thumbnail((1280, 720))
     art_uri = data_uri(art, "JPEG", quality=80, optimize=True, progressive=True)
@@ -237,7 +306,22 @@ if __name__ == "__main__":
     for n in THEMES:
         files = {
             f"terminal-{n}.svg": terminal(n),
-            f"vilage-{n}.svg": vilage_card(n, art_uri, base_uri, flame_uri, icon_uri),
+            f"product-vilage-{n}.svg": product_card(
+                n, "vilage", art_uri, icon_uri, GOLD[n], GOLD[n],
+                "INDIE GAME · IN DEVELOPMENT", "THE VILAGE", "Georgia, 'Times New Roman', serif",
+                ["Real-life habits become quests that grow a village.", "Gamification and product thinking, on solid engineering."],
+                ["1,815 tests", "74 ADRs", "offline PWA"],
+                "TypeScript · React · Phaser · IndexedDB",
+                campfire(492, 424, 1.3, base_uri, flame_uri, "pcf"),
+            ),
+            f"product-focus-coffee-{n}.svg": product_card(
+                n, "fc", fc_art_uri, fc_logo_uri, COFFEE[n]["accent"], COFFEE[n]["warm"],
+                "PRODUCTIVITY APP · WEB LIVE · ANDROID IN TESTING", "Focus Coffee", SANS,
+                ["A cosy Pomodoro and focus timer that turns", "focused minutes into rewards for your own café."],
+                ["227 tests", "offline data", "monetisation soon"],
+                "React · TypeScript · Capacitor · Cloudflare",
+                steam_and_ring(530, 436, COFFEE[n]["accent"], COFFEE[n]["warm"], THEMES[n]["line"]),
+            ),
             f"footer-{n}.svg": footer(n, base_uri, flame_uri),
         }
         for i, p in enumerate(PROJECTS):

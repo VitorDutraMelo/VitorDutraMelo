@@ -42,11 +42,12 @@ Only system fonts are used, because GitHub shows README SVGs as images and does 
 | `assets/brand/terminal-{dark,light}.svg` | Animated terminal that types four commands |
 | `assets/brand/card-*-{dark,light}.svg` | Animated project cards |
 | `assets/brand/pipeline-{dark,light}.svg` | Animated "How I build" stages |
-| `assets/brand/vilage-{dark,light}.svg` | THE VILAGE signature card: official key art, pixel frame, animated official campfire sprite |
+| `assets/brand/product-vilage-{dark,light}.svg` | THE VILAGE product card: official key art, gold pixel frame, animated official campfire sprite |
+| `assets/brand/product-focus-coffee-{dark,light}.svg` | Focus Coffee product card: official banner and logo in its blue and coffee-yellow identity, with an animated Pomodoro ring and rising steam |
 | `assets/brand/footer-{dark,light}.svg` | Footer with the animated campfire |
 | `output` branch: `stats-*`, `langs-*`, `snake-*` | Live stats, languages and snake, rebuilt daily by `.github/workflows/profile-assets.yml` |
 
-THE VILAGE gold (`#E8B04B` dark, `#B7791F` light) is the signature accent. It appears only on the product card, the footer campfire and the snake, so backend engineering stays the main visual language.
+THE VILAGE gold (`#E8B04B` dark, `#B7791F` light) is the signature accent. It appears only on the THE VILAGE card, the footer campfire and the snake. Focus Coffee keeps its own blue (`#1A8CFF`) and coffee yellow (`#F5B82E`), so backend engineering stays the main visual language.
 
 Regenerate the static SVGs with:
 

@@ -24,7 +24,7 @@
 <tr><td align="center" width="48">⚙️</td><td><b>Node.js + TypeScript on PostgreSQL</b>, with Python and Java when they are the right tool.</td></tr>
 <tr><td align="center" width="48">🧪</td><td><b>Tests where it matters:</b> balances, ownership, idempotency and saved data come first.</td></tr>
 <tr><td align="center" width="48">🚀</td><td><b>CI/CD with GitHub Actions:</b> pipelines that test, build and deploy.</td></tr>
-<tr><td align="center" width="48">🏰</td><td><b>Builder of my own products.</b> THE VILAGE is my signature project.</td></tr>
+<tr><td align="center" width="48">🏰</td><td><b>Builder of my own products:</b> THE VILAGE and Focus Coffee, designed and engineered end to end.</td></tr>
 <tr><td align="center" width="48">🤖</td><td><b>AI-assisted, human-owned.</b> Claude and ChatGPT speed me up, and I own every decision and every line that ships.</td></tr>
 </table>
 
@@ -46,7 +46,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Ccloudflare&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light&perline=8" alt="React, Vite, Cloudflare"></picture>
 </p>
 
-## 🚀 Featured backend work
+## ⚡ Featured backend work
 
 <table>
 <tr>
@@ -82,21 +82,30 @@
   <img alt="Six stages, lit one after another: contract, domain, data, tests, CI/CD and product." src="assets/brand/pipeline-light.svg" width="100%">
 </picture>
 
-## 🏰 Signature product: THE VILAGE
+## 🚀 My Products
 
-<a href="https://the-vilage-website.pages.dev">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/vilage-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/brand/vilage-light.svg">
-  <img alt="THE VILAGE: signature product in development. Real-life habits become quests that grow a village. 1,815 passing tests, 74 architecture decision records, offline-first PWA." src="assets/brand/vilage-light.svg" width="100%">
-</picture>
-</a>
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://the-vilage-website.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-vilage-dark.svg"><img src="assets/brand/product-vilage-light.svg" alt="THE VILAGE: indie game in development. Real-life habits become quests that grow a village. 1,815 tests, 74 ADRs, offline PWA." width="100%"></picture></a>
 <p align="center">
-  <a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/🌐%20Official%20website-B7791F?style=for-the-badge" alt="Official website"></a>
-  <a href="https://github.com/VitorDutraMelo/the-vilage-showcase"><img src="https://img.shields.io/badge/📦%20Product%20showcase-1F2937?style=for-the-badge" alt="Product showcase"></a>
-  <a href="https://www.instagram.com/thevilagegame/"><img src="https://img.shields.io/badge/Instagram-@thevilagegame-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/🌐%20Official%20website-B7791F?style=flat-square" alt="Official website"></a>
+<a href="https://github.com/VitorDutraMelo/the-vilage-showcase"><img src="https://img.shields.io/badge/📦%20Showcase-1F2937?style=flat-square" alt="Product showcase"></a>
+<a href="https://www.instagram.com/thevilagegame/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/VitorDutraMelo/focus-coffee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-focus-coffee-dark.svg"><img src="assets/brand/product-focus-coffee-light.svg" alt="Focus Coffee: cosy productivity app with a Pomodoro and focus timer, personalisation and rewards. Web version live, Android in testing, monetisation in preparation. 227 tests." width="100%"></picture></a>
+<p align="center">
+<a href="https://github.com/VitorDutraMelo/focus-coffee"><img src="https://img.shields.io/badge/☕%20Repository-1A8CFF?style=flat-square" alt="Focus Coffee repository"></a>
+<img src="https://img.shields.io/badge/Web-live-4FA85A?style=flat-square" alt="Web version live">
+<img src="https://img.shields.io/badge/Android-in%20testing-F5B82E?style=flat-square" alt="Android in testing">
+</p>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>🏰 <b>THE VILAGE</b>: a cosy indie game where habits build a village &nbsp;·&nbsp; ☕ <b>Focus Coffee</b>: a cosy productivity app with Pomodoro and focus timers, café personalisation, rewards and data that stays on your device. Monetisation is in preparation.</sub></p>
 
 ## 📊 GitHub in numbers
 
@@ -119,6 +128,7 @@
 - 🏋️ **The Club**: building the backend for a social fitness platform with Express, Prisma, JWT and integration tests.
 - 👶 **BabyTracker** (Escola Nova Era Tech): backend contributor in a cross-functional team, working on JWT authentication with four merged PRs.
 - 🏰 **THE VILAGE**: in active development, with seasons and festivals as the latest systems.
+- ☕ **Focus Coffee**: the web version is live; Android is in testing ahead of a Google Play release, with monetisation in preparation.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/footer-dark.svg">
