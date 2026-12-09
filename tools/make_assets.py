@@ -301,8 +301,6 @@ def divider(name):
 
 
 if __name__ == "__main__":
-    out = sys.argv[1]
-    for n in THEMES:
-        for kind, fn in (("hero", hero), ("pipeline", pipeline)):
-            with open(f"{out}/{kind}-{n}.svg", "w") as f:
-                f.write(fn(n) + "\n")
+    # The hero and pipeline are now drawn by tools/pixel.py; this module keeps
+    # the shared palette and helpers used by tools/make_cards.py.
+    sys.exit("Use tools/pixel.py for the hero, cards, pipeline and footer.")

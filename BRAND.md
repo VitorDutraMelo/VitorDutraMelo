@@ -1,57 +1,53 @@
 # Profile identity
 
-A quiet, technical system for this profile. Backend engineering leads; products sit on top of it.
+Pixel art, colour and motion, with backend engineering at the centre.
 
 ## Idea
 
-**Reliable backend systems, and the real products that run on them.**
+**The Backend Village.** The hero is a pixel-art village drawn with official THE VILAGE sprites, recast as a backend: the watchtower is the API gateway, the cabin handles auth, the cottage holds the business logic and the warehouse is the database. Data packets hop between them while the official campfire burns. Dark mode is night (stars, moon, lit windows); light mode is day (sun, clouds).
 
-The hero is a live request trace: a request leaves the client, passes the API, is authenticated, reaches the domain rules and is committed to PostgreSQL, then the response returns. The same metaphor carries through the "How I build" pipeline, where six stages light up in order.
+The rest of the profile follows the same language: a 5x7 pixel font, chunky pixel icons, hard shadows and dashed pixel frames.
 
-## Palette
+## Colour
 
-| Role | Dark mode | Light mode |
+| Role | Dark (night) | Light (day) |
 |---|---|---|
-| Background (gradient) | `#070B11` → `#0D1520` | `#FBFBF8` → `#F1F4F7` |
-| Panel | `#0F1A27` | `#FFFFFF` |
-| Lines and grid | `#24364A` / `#1B2634` | `#C9D4DF` / `#E1E7EE` |
-| Text | `#E6EDF3` | `#0F172A` |
-| Muted text | `#8796A8` | `#526070` |
-| Accent (requests) | `#3DD6F5` | `#0891B2` |
-| Secondary (data) | `#8B9CFF` | `#4F46E5` |
-| Success (responses) | `#34D399` | `#059669` |
+| Sky | `#0B1026` → `#1B2350` → `#3A2F5E` | `#7EC8F2` → `#B8E3FA` → `#FDE7C6` |
+| Grass | `#2E4A2C` | `#5FA84B` |
+| Gold (signature) | `#F2C14E` | `#C9781A` |
+| Packets | `#4FE3FF` | `#0E7FA8` |
+| Text | `#F4F1E8` | `#16213E` |
 
-## Typography
+Each backend project card has its own gradient so the grid reads as a colourful set: indigo (Link Analytics), green (Wallet), magenta (TaskFlow), orange (Transaction Stats), ocean blue (ShiftMark) and purple-to-orange (Retail POS). The cards work on both themes, so there is one file per card.
 
-- **Headings and body:** the system sans-serif stack.
-- **Labels, chips and traces:** the system monospace stack.
-
-Only system fonts are used, because GitHub shows README SVGs as images and does not load web fonts.
+The pipeline uses one colour per stage. Focus Coffee keeps its own blue (`#1A8CFF`) and coffee yellow (`#F5B82E`).
 
 ## Motion
 
-- SMIL animation inside the SVGs, so no scripts and no third-party services are needed.
-- Slow loops (4.8 s for the request trace, 9 s for the pipeline, 6 s for dividers) that read as alive rather than busy.
-- Motion always means something: packets are requests and responses, and lit stages are work in progress.
+All animation is SMIL inside the SVGs: no scripts and no third-party services.
+
+- **Hero:** twinkling stars and a shooting star, drifting clouds, flickering windows, the 6-frame campfire, packets on dashed arcs and a blinking cursor.
+- **Cards:** a shine sweep plus an animated pixel icon: a swinging link with rising bars, falling coins, a flying envelope, steam and a sparkline, a ticking clock and a bouncing trolley.
+- **Pipeline:** a glowing packet walks the rail and each stage hops as it passes.
+- **Stats:** a two-frame pixel flame for the streak, tiles that fade in and language bars that fill block by block.
+- **Snake:** Platane's snake, wrapped in a pixel frame after it is generated.
 
 ## Assets
 
 | File | Purpose |
 |---|---|
-| `assets/brand/hero-{dark,light}.svg` | Animated hero with the request trace |
-| `assets/brand/terminal-{dark,light}.svg` | Animated terminal that types four commands |
-| `assets/brand/card-*-{dark,light}.svg` | Animated project cards |
-| `assets/brand/pipeline-{dark,light}.svg` | Animated "How I build" stages |
-| `assets/brand/product-vilage-{dark,light}.svg` | THE VILAGE product card: official key art, gold pixel frame, animated official campfire sprite |
-| `assets/brand/product-focus-coffee-{dark,light}.svg` | Focus Coffee product card: official banner and logo in its blue and coffee-yellow identity, with an animated Pomodoro ring and rising steam |
-| `assets/brand/footer-{dark,light}.svg` | Footer with the animated campfire |
-| `output` branch: `stats-*`, `langs-*`, `snake-*` | Live stats, languages and snake, rebuilt daily by `.github/workflows/profile-assets.yml` |
-
-THE VILAGE gold (`#E8B04B` dark, `#B7791F` light) is the signature accent. It appears only on the THE VILAGE card, the footer campfire and the snake. Focus Coffee keeps its own blue (`#1A8CFF`) and coffee yellow (`#F5B82E`), so backend engineering stays the main visual language.
+| `assets/brand/hero-{dark,light}.svg` | The Backend Village hero |
+| `assets/brand/card-*.svg` | Illustrated backend project cards |
+| `assets/brand/pipeline-{dark,light}.svg` | "How I build" stages |
+| `assets/brand/product-vilage-{dark,light}.svg` | THE VILAGE product card (official key art and campfire) |
+| `assets/brand/product-focus-coffee-{dark,light}.svg` | Focus Coffee product card (official banner and logo) |
+| `assets/brand/footer-{dark,light}.svg` | Village footer |
+| `assets/pixel-src/` | Official THE VILAGE sprites used by the hero and footer |
+| `output` branch: `stats-*`, `langs-*`, `snake-*` | Live stats, languages and framed snake, rebuilt daily by `.github/workflows/profile-assets.yml` |
 
 Regenerate the static SVGs with:
 
 ```bash
-python3 tools/make_assets.py assets/brand
-python3 tools/make_cards.py assets/the-vilage/source assets/brand
+python3 tools/pixel.py assets/pixel-src assets/brand
+python3 tools/make_cards.py assets/the-vilage/source assets/brand   # product cards
 ```

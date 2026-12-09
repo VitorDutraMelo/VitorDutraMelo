@@ -305,7 +305,6 @@ if __name__ == "__main__":
     icon_uri = data_uri(icon)
     for n in THEMES:
         files = {
-            f"terminal-{n}.svg": terminal(n),
             f"product-vilage-{n}.svg": product_card(
                 n, "vilage", art_uri, icon_uri, GOLD[n], GOLD[n],
                 "INDIE GAME · IN DEVELOPMENT", "THE VILAGE", "Georgia, 'Times New Roman', serif",
@@ -322,10 +321,8 @@ if __name__ == "__main__":
                 "React · TypeScript · Capacitor · Cloudflare",
                 steam_and_ring(530, 436, COFFEE[n]["accent"], COFFEE[n]["warm"], THEMES[n]["line"]),
             ),
-            f"footer-{n}.svg": footer(n, base_uri, flame_uri),
         }
-        for i, p in enumerate(PROJECTS):
-            files[f"card-{p[0]}-{n}.svg"] = card(n, *p, i)
+        # Hero, project cards, pipeline and footer now come from tools/pixel.py.
         for fn, body in files.items():
             with open(f"{out}/{fn}", "w") as f:
                 f.write(body + "\n")
