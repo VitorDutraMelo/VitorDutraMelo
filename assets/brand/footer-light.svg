@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-labelledby="ft">
+<title id="ft">Thanks for stopping by. Backend by trade, builder by choice.</title>
+<defs>
+  <radialGradient id="glowL" cx="18%" cy="20%" r="70%">
+    <stop offset="0" stop-color="#4F46E5" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="78%" cy="55%" r="55%">
+    <stop offset="0" stop-color="#0891B2" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#E1E7EE"/>
+  </pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBFBF8"/><stop offset="1" stop-color="#F1F4F7"/>
+  </linearGradient>
+  <filter id="soft" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="3.2"/>
+  </filter>
+  <linearGradient id="scan" x1="0" x2="1">
+    <stop offset="0" stop-color="#0891B2" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#0891B2" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1280" height="150" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="1280" height="150" fill="url(#bg)"/><rect width="1280" height="150" fill="url(#dots)" opacity="0.9"/><rect width="1280" height="150" fill="url(#glowL)"/><rect width="1280" height="150" fill="url(#glowR)"/></g><rect x="0.5" y="0.5" width="1279" height="149" rx="16" fill="none" stroke="#C9D4DF"/>
+<line x1="40" y1="112" x2="1240" y2="112" stroke="#C9D4DF"/>
+<line x1="40" y1="112" x2="1240" y2="112" stroke="#0891B2" stroke-dasharray="2 16" opacity="0.6"><animate attributeName="stroke-dashoffset" values="36;0" dur="1.6s" repeatCount="indefinite"/></line>
+<text x="640.0" y="64" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Thanks for stopping by</text>
+<text x="640.0" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#526070">backend by trade <tspan fill="#B7791F">·</tspan> builder by choice</text>
+
+<g>
+  <clipPath id="ff"><rect x="94.4" y="30.0" width="38.4" height="52.8"/></clipPath>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAAgCAYAAABHA7voAAABwklEQVR4Xu2XLUwDQRCFtwQwKBRgKYYcSSHBYhsSPJUoEiyqDoFDYUlQSPAkpBZLAk24YgDJj0JhQEAy5ZXMuxs21xRSbvcz173t/mTevLld5yKRSCTSP5WiQ5eT+kfRMYPkIm0V2vPIIBcfRkatTVlKHR7tqiGdzoO09/cO5Gn1g5vrezV+fmFWtTHP6lpd3mf7XW4GWcqWXsFMPkM5n1LbzS2JMBQ5O20pJbjfB4+HggD9trLdDGIlw1GQlYO32DuIJCLVWKz9alU9vmpLlmF/rCyAV+Fh7K/0CmaqKJTjagflqmPPErTql3LJzIS0k7lxZbP09k3a6ePrj/bzjW84ZEh3XfaiVZ1B6RWsWFVzc2NHRR7KgfWVSflZW5qWZ/vyKVdBYCls9fO8J+cvav679ynVRtUG8GLpFex5kKsmqhV/nwA85pxWDpHn96wAMgCwYsiI73XywT65ZgTjwUwVtSKBnIcX7eqoFWXlAN5DSUsxXoe956P0HuydRfu9PfwVvjMoE95Jhk/hUNQ6kwLf/Y/viXx/5LOldT8EVo3g/YdbRRkrYsCnMP/PN5+vvyjhVFELq7oOC5b3gvFg5L/zCTkX8g8HcdTbAAAAAElFTkSuQmCC" x="80" y="66" width="67.2" height="38.4" style="image-rendering:pixelated"/>
+  <g clip-path="url(#ff)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAAsCAYAAAAzWrf+AAAFF0lEQVR4Xu2cv2sUQRTHNypnrYhVinA2oqYKOfwXxBQGCwXLVAF7wUZsBP8CK7ESkiL+gID/gIUkpDKKTcIVqUS0NqARd+Y7x7718WZmZzZn5n2qXLjb2Znd+37fe/Nuq0pRFEVRFEVRlJKYiZ3s0fjh0d/Pri+9aRzi7u7n6GMq3cF1mZl7otfBg1Me71GUE8t/rxJr167UTnRn81Z9keBIpTgR5g9yzZuu80lxGHUApWjOhM4eSpBLaWI5fPE29qNB0BjbKePT8/VxZm6+79VVl2+b4V5v1EaYnf37r+ox+nIe4LvOoTmQOoBSNJ3V6rgd4eejq7X0cQqY26kwfygxOPv4U+e19WFv6XI9/9mF0w0nSD1vTvH7cgLqAPvPvtXzvbT5pdM6qwMoRSPmAPQbjlj3cOtHQ3H6dgKMNxidMxdw43vjQqZWQAmcx/qD5nnkZntsNGy4+u91yA3NQfq6DzDvruOpAyhFIzoAoDHucUFjQaq4fSv/tLE499uc0m4/ZwbnW66aEUFuEIng+sc6gTqAUjTeDjAtTKsTIScCsYrkC83NsP+Aqli16XukNHC5WGqwzm68jqgDKEXj7QCos99ZuV4v2KD6YBaOVF9y0ar6WBDzoiqQC6q41IkOdn7ZofvRFCnXSe1AGA/HpetBST0+cPfhyPynaxWqn6ulKFOKtwOAw+fvjAOs3LDfQPM6VS8Kpxxc7J9b+TmkGFRS6FByKWoo1AlcTJ7pfgDSuIs7JukJ3R9QB1CKJtgBKFDCxR3Tm7FWmf78rgpIY0zE2EObg4DlxA4k4Zxo3uRC1UebC2WCrgPt/YHywplpLpLbOagT5qoGYR5un6MyvU9Y/+HqBfPa9ggB6X5UB1CKJt4BiPKhG3F7nKcvHcfvG9rtycX+qedPlR/Kh3Gg/PQ6pM6JpGqPc8JMiOMD68jDVePIyE2k+1EdQCka0QFo9t3CfvOwL4CeEMRewDcnEMcDF+/Vfw1Gzf2IXDGvy0Fs/blvnPKj+5UoX7VlqnG5gRO5mDsz3P3g1gG5WCTqAErRiA4gYpW4mjfvpE6A/YFYZeayfowHBUA1CEod60CAVh1cDiIoTupuzNb86fgkF8u1M95SfpwHrv/Xl41bBe+XqjChhOaC0vVQB1CKRnQAmoXHxl6+OUAsOK9Z25c+u2CO1HWHmo29Geer7H5IalqxPxk/dw4QqryT95seqVgnoE48GNl6v+BAFC4CUQdQikZ0ADCJRacMTokttCrV2YkwHnCvTTUKyrc2TrMj3lJeOr6FOiDq353nS6HK60noedDIw3cdQlEHUIqGdQCxCiIooW8MlpyOPTpsz4kE2Q9J3RvFwuQCXasw3juwmRGrYB1RB1CKRswB2CpIIL6KxDkP14PjoPXo41JkS2xvULQDWdw6JapGoftVXH8CzUlif6Oc+v6jT8tQB1CKpuUAvt2PLExv0MGO+URoNYDdd2CqIY7IblXXe2J/14D9BJFEsTjt+vSGqUZVtg7v+5wg9voH9tx0fUpGK/aXIPOnDjT5nUQTdQClaFoOwH7zAhWAOkFsTOp+c2p7jUTlJ9BnmIY6UCw0Fpd6UiZVF/tkNxrT+64/cWDsjEv7El1zD24/BuuPXCJ0R7gVAUjOH1gFVAdQisY5QOu3prTv3BemO9Dt5AlPLINC782Z596nwlf5J+tgHjvP5iCe0B1MSYlbyh8KiYWBrwKH9vyEIjkh1j813P2nDqAUzR8PEJbjDyo0xwAAAABJRU5ErkJggg==" x="94.4" y="30.0" width="230.39999999999998" height="52.8" style="image-rendering:pixelated">
+      <animate attributeName="x" values="94.4;56.0;17.6;-20.8;-59.2;-97.6" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+    </image>
+  </g>
+</g>
+<circle cx="1190" cy="80" r="5" fill="#059669"><animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="1176" y="85" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#526070">open to opportunities</text>
+</svg>

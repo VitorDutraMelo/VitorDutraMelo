@@ -39,12 +39,18 @@ Only system fonts are used, because GitHub shows README SVGs as images and does 
 | File | Purpose |
 |---|---|
 | `assets/brand/hero-{dark,light}.svg` | Animated hero with the request trace |
+| `assets/brand/terminal-{dark,light}.svg` | Animated terminal that types four commands |
+| `assets/brand/card-*-{dark,light}.svg` | Animated project cards |
 | `assets/brand/pipeline-{dark,light}.svg` | Animated "How I build" stages |
-| `assets/brand/divider-{dark,light}.svg` | Animated section rule |
-| `output` branch: `snake-{dark,light}.svg` | Contribution snake, regenerated daily by `.github/workflows/snake.yml` |
+| `assets/brand/vilage-{dark,light}.svg` | THE VILAGE signature card: official key art, pixel frame, animated official campfire sprite |
+| `assets/brand/footer-{dark,light}.svg` | Footer with the animated campfire |
+| `output` branch: `stats-*`, `langs-*`, `snake-*` | Live stats, languages and snake, rebuilt daily by `.github/workflows/profile-assets.yml` |
 
-Regenerate the brand SVGs with:
+THE VILAGE gold (`#E8B04B` dark, `#B7791F` light) is the signature accent. It appears only on the product card, the footer campfire and the snake, so backend engineering stays the main visual language.
+
+Regenerate the static SVGs with:
 
 ```bash
 python3 tools/make_assets.py assets/brand
+python3 tools/make_cards.py assets/the-vilage/source assets/brand
 ```

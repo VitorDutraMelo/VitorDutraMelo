@@ -4,54 +4,76 @@
   <img alt="Vitor Dutra Melo — Backend Developer, London. An animated request trace flows from a client through an API, authentication and domain services to PostgreSQL and back." src="assets/brand/hero-light.svg" width="100%">
 </picture>
 
-I build the parts of software that people rarely see and always depend on: **APIs, data models, business rules and the tests that keep them honest**. I work mainly in **Node.js and TypeScript on PostgreSQL**, with Python and Java where they fit, and I ship real products on top of those foundations.
-
-[LinkedIn](https://www.linkedin.com/in/vitordutramelo) &nbsp;·&nbsp; [Email](mailto:vitordutra1125@gmail.com) &nbsp;·&nbsp; London, United Kingdom
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/divider-dark.svg">
-  <img alt="" src="assets/brand/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/terminal-light.svg">
+  <img alt="Terminal: whoami → backend developer, London. Stack: Node.js, TypeScript, Python, PostgreSQL, Prisma." src="assets/brand/terminal-light.svg" width="100%">
 </picture>
 
-## Core strengths
+<p align="center">
+  <a href="https://www.linkedin.com/in/vitordutramelo"><img src="https://img.shields.io/badge/LinkedIn-Vitor%20Dutra%20Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:vitordutra1125@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0891B2?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Based%20in-London%2C%20UK-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in London, UK">
+  <a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/THE%20VILAGE-Official%20website-B7791F?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white" alt="THE VILAGE official website"></a>
+</p>
 
-**Backend and REST APIs**: Node.js and TypeScript with Express and NestJS, plus Java with Spring Boot. Validation with Zod, JWT authentication, consistent error contracts and OpenAPI documentation.
+## 👋 About me
 
-**Business logic**: Wallet transfers, sales with stock control, idempotent ledgers and rule-heavy domains where correctness costs money or trust.
+|   |   |
+|:-:|---|
+| 🧠 | **Backend developer in London.** APIs, data models and business rules are my home ground. |
+| ⚙️ | **Node.js + TypeScript on PostgreSQL**, with Python and Java when they are the right tool. |
+| 🧪 | **Tests where it matters:** balances, ownership, idempotency and saved data come first. |
+| 🚀 | **CI/CD with GitHub Actions:** pipelines that test, build and deploy. |
+| 🏰 | **Builder of my own products.** THE VILAGE is my signature project. |
+| 🤖 | **AI-assisted, human-owned.** Claude and ChatGPT speed me up, and I own every decision and every line that ships. |
 
-**Databases**: PostgreSQL with Prisma, migrations and transactions. Also MySQL, SQLite and MongoDB, and IndexedDB for local-first apps.
+## 🧰 Tech stack
 
-**Python**: Data-processing and analysis services with a typed domain model, command-line tooling and pytest.
+<table>
+<tr><td width="150"><b>🖥️ Backend</b></td><td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,ts,python,java,express,nestjs,spring&theme=light" alt="Node.js, TypeScript, Python, Java, Express, NestJS, Spring" height="40"></picture>
+</td></tr>
+<tr><td><b>🗄️ Data</b></td><td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=dark"><img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite,mongodb&theme=light" alt="PostgreSQL, Prisma, MySQL, SQLite, MongoDB" height="40"></picture>
+</td></tr>
+<tr><td><b>🧪 Quality & CI/CD</b></td><td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=dark"><img src="https://skillicons.dev/icons?i=vitest,jest,githubactions,docker,git,linux&theme=light" alt="Vitest, Jest, GitHub Actions, Docker, Git, Linux" height="40"></picture>
+</td></tr>
+<tr><td><b>🎨 Product</b></td><td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=dark"><img src="https://skillicons.dev/icons?i=react,vite,cloudflare&theme=light" alt="React, Vite, Cloudflare" height="40"></picture>
+</td></tr>
+</table>
 
-**Automated testing**: Vitest, Jest, Supertest, JUnit and pytest, aimed at the rules that matter rather than at coverage numbers.
+## 🚀 Featured backend work
 
-**CI/CD and delivery**: GitHub Actions pipelines that test, build and deploy, plus Docker, Cloudflare Pages and GitHub Pages.
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/VitorDutraMelo/link-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/card-link-analytics-dark.svg"><img src="assets/brand/card-link-analytics-light.svg" alt="Link Analytics: URL shortener and click-analytics API. TypeScript, Express 5, PostgreSQL, Prisma." width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/VitorDutraMelo/payment-wallet-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/card-payment-wallet-dark.svg"><img src="assets/brand/card-payment-wallet-light.svg" alt="Payment and Wallet API: wallets, deposits and transfers in one database transaction. Node.js, Express, PostgreSQL, Prisma." width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/VitorDutraMelo/taskflow-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/card-taskflow-dark.svg"><img src="assets/brand/card-taskflow-light.svg" alt="TaskFlow API: task API with email notifications. TypeScript, Express, Prisma, Mailgun." width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/VitorDutraMelo/Desafio_ITAU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/card-transaction-stats-dark.svg"><img src="assets/brand/card-transaction-stats-light.svg" alt="Transaction Statistics API: live statistics over a sliding time window. Java 21, Spring Boot 3, JUnit." width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/VitorDutraMelo/shiftmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/card-shiftmark-dark.svg"><img src="assets/brand/card-shiftmark-light.svg" alt="ShiftMark: offline-first app for shift workers, shipped and deployed by GitHub Actions. React, TypeScript, IndexedDB." width="100%"></picture></a></td>
+<td width="50%" valign="middle">
 
-**Architecture and system design**: Layered services (routes, controllers, services, repositories), contract-first APIs and written architecture decision records.
+**🛠️ Engineering habits behind every card**
 
-## Selected backend work
+✅ Layered services: routes → controllers → services → data<br>
+📜 Contracts first, with Zod validation and OpenAPI<br>
+🔐 JWT, bcrypt, Helmet and rate limiting<br>
+🧾 Money and stock moved inside database transactions<br>
+🧪 Vitest, Jest, Supertest, JUnit and pytest<br>
+🔁 GitHub Actions pipelines that test, build and deploy
 
-**[Link Analytics](https://github.com/VitorDutraMelo/link-analystics)**: URL shortener and click-analytics API.<br>
-Layered architecture, cryptographically random short codes, ownership-scoped queries, Helmet and rate limiting, a full OpenAPI contract, and Vitest with Supertest.<br>
-<sub>TypeScript · Express 5 · PostgreSQL · Prisma · Zod · JWT</sub>
+</td>
+</tr>
+</table>
 
-**[Payment & Wallet API](https://github.com/VitorDutraMelo/payment-wallet-api)**: Digital wallets with deposits and transfers.<br>
-Both sides of a transfer are written in one database transaction, with balance limits, self-transfer protection and Swagger documentation.<br>
-<sub>Node.js · Express · PostgreSQL · Prisma · JWT · Zod</sub>
-
-**[TaskFlow API](https://github.com/VitorDutraMelo/taskflow-api)**: Task management API with email notifications.<br>
-CRUD with validation, an integration with Mailgun, OpenAPI documentation and an automated test suite for the full flow.<br>
-<sub>TypeScript · Express · Prisma · SQLite · Mailgun · Vitest</sub>
-
-**[Transaction Statistics API](https://github.com/VitorDutraMelo/Desafio_ITAU)**: Real-time statistics over a sliding time window.<br>
-Validation rules, a global exception handler, Actuator health and metrics, and unit and controller tests.<br>
-<sub>Java 21 · Spring Boot 3 · Gradle · JUnit · OpenAPI</sub>
-
-**[ShiftMark](https://github.com/VitorDutraMelo/shiftmark)**: Product engineering, shipped.<br>
-An offline-first app for shift workers covering time clock, schedules, earnings, numbered PDF invoices and encrypted backups. It is tested and deployed by GitHub Actions on every push.<br>
-<sub>React · TypeScript · IndexedDB (Dexie) · jsPDF · Vitest · GitHub Actions</sub>
-
-## How I build
+## ⚙️ How I build
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/pipeline-dark.svg">
@@ -59,44 +81,45 @@ An offline-first app for shift workers covering time clock, schedules, earnings,
   <img alt="Six stages, lit one after another: contract, domain, data, tests, CI/CD and product." src="assets/brand/pipeline-light.svg" width="100%">
 </picture>
 
-- **Contracts first.** I settle routes, validation, status codes and error formats before writing handlers.
-- **Rules live in services.** Controllers stay thin, and the business logic stays testable without HTTP or a database.
-- **Tests guard behaviour.** I test balances, ownership, idempotency and saved data first.
-- **Decisions are written down.** Changelogs and architecture decision records keep the reasoning next to the code.
-- **AI-assisted, human-owned.** I use Claude and ChatGPT to support implementation, architecture exploration, documentation, testing and debugging. The decisions are mine, and I review, test and validate everything that reaches the codebase.
+## 🏰 Signature product: THE VILAGE
 
-## Currently
+<a href="https://the-vilage-website.pages.dev">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/vilage-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/vilage-light.svg">
+  <img alt="THE VILAGE: signature product in development. Real-life habits become quests that grow a village. 1,815 passing tests, 74 architecture decision records, offline-first PWA." src="assets/brand/vilage-light.svg" width="100%">
+</picture>
+</a>
 
-- **The Club**: building the backend for a social fitness platform with Express.js, Prisma, JWT and integration tests.
-- **BabyTracker** (Escola Nova Era Tech): backend contributor in a cross-functional Backend, Android, iOS and Web team. JWT authentication in Node.js and TypeScript, with four merged pull requests, working in Agile/Scrum.
+<p align="center">
+  <a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/🌐%20Official%20website-B7791F?style=for-the-badge" alt="Official website"></a>
+  <a href="https://github.com/VitorDutraMelo/the-vilage-showcase"><img src="https://img.shields.io/badge/📦%20Product%20showcase-1F2937?style=for-the-badge" alt="Product showcase"></a>
+  <a href="https://www.instagram.com/thevilagegame/"><img src="https://img.shields.io/badge/Instagram-@thevilagegame-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-## Signature product: THE VILAGE
+## 📊 GitHub in numbers
 
-<a href="https://the-vilage.pages.dev"><img src="assets/the-vilage/key-art.jpg" alt="THE VILAGE key art: Change your habits. Build your village. Live your adventure." width="100%"></a>
-
-My own product, designed and engineered end to end. It is a cosy game in which real-life habits become quests that grow a village, and it combines gamification and product thinking with serious engineering underneath.
-
-<sub>TypeScript · React · Phaser · offline-first PWA · IndexedDB with versioned saves · idempotent economy ledger · **1,815 passing tests** · 74 architecture decision records</sub>
-
-[Play in the browser](https://the-vilage.pages.dev) &nbsp;·&nbsp; [Product showcase](https://github.com/VitorDutraMelo/the-vilage-showcase) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/thevilagegame/)
-
-## Activity
+<table>
+<tr>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/stats-light.svg" alt="GitHub activity: contributions, commits, pull requests, streaks and public repositories." width="100%"></picture></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/langs-dark.svg"><img src="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/langs-light.svg" alt="Most used languages across public repositories." width="100%"></picture></td>
+</tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/snake-light.svg">
-  <img alt="My contribution graph being eaten by a snake, regenerated daily by a GitHub Actions workflow in this repository." src="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/snake-light.svg" width="100%">
+  <img alt="A golden snake eating my contribution graph." src="https://raw.githubusercontent.com/VitorDutraMelo/VitorDutraMelo/output/snake-light.svg" width="100%">
 </picture>
 
-<sub>Regenerated every day by a GitHub Actions workflow in this repository.</sub>
+<p align="center"><sub>🐍 Stats and snake are rebuilt every day by a GitHub Actions workflow in this repository, with no third-party stats service.</sub></p>
 
-## Beyond the code
+## 🔭 Right now
 
-I care about software that is honest with its users: clear rules, no surprises with their data, and features that do what they say. Building my own products keeps me close to the whole journey, from the database schema to the moment someone opens the app.
+- 🏋️ **The Club**: building the backend for a social fitness platform with Express, Prisma, JWT and integration tests.
+- 👶 **BabyTracker** (Escola Nova Era Tech): backend contributor in a cross-functional team, working on JWT authentication with four merged PRs.
+- 🏰 **THE VILAGE**: in active development, with seasons and festivals as the latest systems.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/divider-dark.svg">
-  <img alt="" src="assets/brand/divider-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/footer-dark.svg">
+  <img alt="Thanks for stopping by. Backend by trade, builder by choice." src="assets/brand/footer-light.svg" width="100%">
 </picture>
-
-<p align="center"><sub>Vitor Dutra Melo · Backend Developer · London</sub></p>

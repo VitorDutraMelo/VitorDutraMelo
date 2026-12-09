@@ -1,0 +1,53 @@
+name: Profile assets
+
+# Regenerates the live profile assets every day and publishes them to the
+# `output` branch, which the README reads from:
+#   - stats-{dark,light}.svg  GitHub activity (contributions, streaks, repos)
+#   - langs-{dark,light}.svg  most used languages across public repositories
+#   - snake-{dark,light}.svg  the contribution graph being eaten by a snake
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-assets.yml"
+      - "tools/stats.py"
+      - "tools/make_assets.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/stats.py "${{ github.repository_owner }}" dist
+
+      - name: Generate snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#B7791F&color_dots=#EEF2F6,#BDE7F1,#7CCFE3,#2FA9C9,#0891B2
+            dist/snake-dark.svg?palette=github-dark&color_snake=#E8B04B&color_dots=#111A25,#0F3B4A,#11607A,#1A8FB0,#3DD6F5
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: regenerate profile assets"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
