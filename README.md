@@ -1,343 +1,113 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-light.svg">
+  <img alt="Vitor Dutra Melo — Backend Engineer. Reliable systems underneath. Thoughtful products on top." src="assets/brand/banner-light.svg" width="100%">
+</picture>
 
-# 👨‍💻 Vitor Dutra Melo
+I'm a **backend developer based in London**. I design and build the parts of software that people rarely see but always depend on: APIs, data models, authentication and the tests that keep them honest. I work mostly with **Node.js, TypeScript and PostgreSQL**.
 
-### Backend Developer • Node.js • TypeScript • PostgreSQL
+Alongside that, I build my own products end to end. The largest is **THE VILAGE**, an independent game in active development.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+reliable+backend+systems;REST+APIs+%7C+Clean+Architecture+%7C+Databases;Turning+ideas+into+real-world+software;Always+learning.+Always+building." alt="Typing SVG" />
+[LinkedIn](https://www.linkedin.com/in/vitordutramelo) · [Email](mailto:vitordutra1125@gmail.com) · [THE VILAGE](https://the-vilage.pages.dev)
 
-<br><br>
+<br>
 
-<a href="https://www.linkedin.com/in/vitordutramelo">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## Now
 
-<a href="mailto:vitordutra1125@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+- **The Club** — developing the backend for a social fitness platform: Express.js, Prisma, JWT and integration tests.
+- **BabyTracker** — backend contributor in a cross-functional team (Backend, Android, iOS, Web) at Escola Nova Era Tech. JWT authentication in Node.js and TypeScript, with four merged pull requests, working in Agile/Scrum.
+- **THE VILAGE** — designing and engineering my own game, below.
 
-<a href="https://github.com/VitorDutraMelo">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br>
 
-<br><br>
+## THE VILAGE
 
-<img src="https://komarev.com/ghpvc/?username=VitorDutraMelo&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS"/>
+<a href="https://the-vilage.pages.dev"><img src="assets/the-vilage/key-art.jpg" alt="THE VILAGE key art: a pixel-art medieval village at dusk. Change your habits. Build your village. Live your adventure." width="100%"></a>
 
-<img src="https://img.shields.io/github/followers/VitorDutraMelo?style=for-the-badge&logo=github&label=FOLLOWERS&color=58A6FF"/>
+**_Your Real-Life Journey. Your Fantasy World._**<br>
+A cosy medieval pixel-art game in which the habits you keep in real life become quests, and every quest you complete helps a small village grow.
 
-</div>
+#### The game
 
----
+- A village that grows through real construction work, placeable cottages, paths and decorations
+- Progression driven by real habits, scheduled by day of the week
+- Farming, and animal husbandry in a stable (chickens, sheep, cows)
+- An economy of gold, silver and XP with daily anti-abuse limits
+- Resource gathering, a warehouse, crafting and an inventory with weight
+- Villagers, families, a guild of workers and a guiding Elder
+- A world map with six regions to explore, and real-time PvE combat
+- Weekly village defence tied to your habit goal
+- Seasons and monthly festivals on the British calendar
 
-## 👋 About Me
+#### The engineering
 
-I'm **Vitor Dutra Melo**, a Backend Developer passionate about building systems that are clean, scalable and easy to maintain.
-
-🇧🇷 Brazilian Developer
-📍 Based in London, United Kingdom 🇬🇧
-⚙️ Focused on Backend Development and APIs
-🧠 Interested in Software Architecture and System Design
-🚀 Building projects focused on real-world problems
-📚 Continuously improving my technical and English skills
-
-```ts
-const developer = {
-  name: "Vitor Dutra Melo",
-  role: "Backend Developer",
-  location: "London, UK",
-
-  mainStack: [
-    "Node.js",
-    "TypeScript",
-    "Express",
-    "PostgreSQL",
-    "Prisma",
-  ],
-
-  principles: [
-    "Clean Architecture",
-    "SOLID",
-    "Maintainability",
-    "Scalability",
-  ],
-
-  mindset: "Keep learning. Keep building.",
-};
-```
-
----
-
-# ⚡ Core Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,ts,js,express,postgres,mysql,prisma,docker,git,github,linux,vscode,postman&perline=7" />
-
-</div>
-
----
-
-## 🧩 Backend
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js&logoColor=68A063"/>
-<img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
-<img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/Express.js-20232A?style=for-the-badge&logo=express&logoColor=white"/>
-
-</div>
-
----
-
-## 🗃️ Database & ORM
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PostgreSQL-20232A?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-<img src="https://img.shields.io/badge/MySQL-20232A?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
-<img src="https://img.shields.io/badge/Prisma-20232A?style=for-the-badge&logo=prisma&logoColor=white"/>
-
-</div>
-
----
-
-## 🛠️ Development Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Git-20232A?style=for-the-badge&logo=git&logoColor=F05032"/>
-<img src="https://img.shields.io/badge/GitHub-20232A?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-20232A?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/Linux-20232A?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-<img src="https://img.shields.io/badge/Postman-20232A?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
-<img src="https://img.shields.io/badge/VS%20Code-20232A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC"/>
-
-</div>
-
----
-
-# 🎯 Backend Skills
+- TypeScript, React and Phaser, built with Vite
+- Installable, offline-first PWA for desktop and mobile
+- Local-first persistence in IndexedDB with a versioned save schema, JSON backup and restore
+- Idempotent economy ledger, so nothing is paid twice
+- **1,815 automated tests** across 149 files, all passing (Vitest and Testing Library)
+- 74 architecture decision records
+- Interface in British English and Brazilian Portuguese
+- Deployed on Cloudflare Pages
 
 <table>
-
 <tr>
-
-<td width="50%" valign="top">
-
-### 🏗️ Architecture
-
-* Clean Architecture
-* SOLID Principles
-* Modular Architecture
-* Separation of Concerns
-* Maintainable Code
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌐 APIs
-
-* REST API Design
-* HTTP Status Codes
-* Error Handling
-* Swagger / OpenAPI
-* API Documentation
-
-</td>
-
+<td width="68%"><img src="assets/the-vilage/village-desktop.jpg" alt="THE VILAGE on desktop: the central village with a timber house, a watchtower, a farm plot, villagers and the Elder around a campfire" width="100%"></td>
+<td width="32%"><img src="assets/the-vilage/village-mobile.jpg" alt="THE VILAGE on a phone: the same village in portrait layout with the bottom navigation bar" width="100%"></td>
 </tr>
-
 <tr>
-
-<td width="50%" valign="top">
-
-### 🔐 Security
-
-* JWT Authentication
-* Authorization
-* Password Hashing
-* Environment Variables
-* Input Validation
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🗄️ Databases
-
-* Data Modeling
-* Relationships
-* SQL
-* PostgreSQL
-* Prisma ORM
-
-</td>
-
+<td align="center"><sub>Desktop</sub></td>
+<td align="center"><sub>Mobile</sub></td>
 </tr>
-
 </table>
 
----
-
-# 🔭 Currently Exploring
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/System%20Design-20232A?style=for-the-badge&logo=diagramsdotnet&logoColor=58A6FF"/>
-
-<img src="https://img.shields.io/badge/Docker-20232A?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-
-<img src="https://img.shields.io/badge/Software%20Architecture-20232A?style=for-the-badge&logo=blueprint&logoColor=58A6FF"/>
-
-<img src="https://img.shields.io/badge/Testing-20232A?style=for-the-badge&logo=jest&logoColor=C21325"/>
-
-<img src="https://img.shields.io/badge/Cloud-20232A?style=for-the-badge&logo=icloud&logoColor=58A6FF"/>
-
-</div>
+**[Play in your browser](https://the-vilage.pages.dev)** · [Instagram](https://www.instagram.com/thevilagegame/) · <sub>The source code is private. Screenshots are from the game in development.</sub>
 
 <br>
 
-I'm currently focused on becoming a stronger Backend Developer by improving my knowledge in:
+## Selected engineering work
 
-* 🧱 Software Architecture
-* 🐳 Containerized Applications
-* ☁️ Cloud Infrastructure
-* 🧪 Automated Testing
-* 📈 Scalable Systems
-* 🔐 Backend Security
-* ⚡ API Performance
+Each project was chosen to show a different side of how I work.
 
----
+**[Link Analytics](https://github.com/VitorDutraMelo/link-analystics)**<br>
+URL shortener and click-analytics API: layered architecture, ownership-scoped queries, rate limiting, full OpenAPI contract.<br>
+<sub>TypeScript · Express 5 · PostgreSQL · Prisma · Zod · Vitest</sub>
 
-# 📊 GitHub Overview
+**[Payment & Wallet API](https://github.com/VitorDutraMelo/payment-wallet-api)**<br>
+Wallets, deposits and transfers, with both sides of a transfer written in one database transaction and balance limits enforced.<br>
+<sub>Node.js · Express · PostgreSQL · Prisma · JWT · Swagger</sub>
 
-<div align="center">
+**[Transaction Statistics API](https://github.com/VitorDutraMelo/Desafio_ITAU)**<br>
+Real-time statistics over a sliding time window, validation rules and unit and controller tests.<br>
+<sub>Java 21 · Spring Boot 3 · Gradle · JUnit · OpenAPI</sub>
 
-<a href="https://github.com/VitorDutraMelo">
-<img src="https://img.shields.io/badge/GitHub-VitorDutraMelo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**[ShiftMark](https://github.com/VitorDutraMelo/shiftmark)**<br>
+Offline-first PWA for shift workers: clock-in, schedules, earnings, PDF invoices, encrypted backups; tested and deployed by CI.<br>
+<sub>React · TypeScript · IndexedDB (Dexie) · jsPDF · GitHub Actions</sub>
 
-<img src="https://img.shields.io/github/followers/VitorDutraMelo?style=for-the-badge&logo=github&label=Followers&color=58A6FF"/>
-
-<img src="https://img.shields.io/github/stars/VitorDutraMelo?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars&color=58A6FF"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Backend-Developer-58A6FF?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Focus-REST%20APIs-58A6FF?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Architecture-Clean%20Architecture-58A6FF?style=for-the-badge"/>
-
-</div>
-
----
-
-# 🚀 Development Journey
-
-<div align="center">
-
-### 🧠 Learn → 💻 Build → 🧪 Test → 🚀 Deploy → 📈 Improve
+**[Nova Era Tech Backend Challenges](https://github.com/VitorDutraMelo/Desafios-Nova.Era.Tech)**<br>
+Fifteen backend challenges, from SQL and MongoDB modelling to NestJS, Docker Compose, mocking and multi-service architecture.<br>
+<sub>Node.js · NestJS · MySQL · MongoDB · Docker · Jest</sub>
 
 <br>
 
-<img src="https://img.shields.io/badge/01-Learn-20232A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-Build-58A6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-Test-20232A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-Deploy-58A6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/05-Improve-20232A?style=for-the-badge"/>
+## Toolbox
 
-</div>
-
----
-
-# 🧠 Development Principles
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Clean%20Code-✓-58A6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOLID-✓-58A6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scalability-✓-58A6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Maintainability-✓-58A6FF?style=for-the-badge"/>
-
-</div>
+**Backend** — Node.js, TypeScript, Express, NestJS, Java with Spring Boot<br>
+**Data** — PostgreSQL, MySQL, SQLite, MongoDB, Prisma, IndexedDB<br>
+**Quality** — Vitest, Jest, Supertest, JUnit, Testing Library, ESLint<br>
+**Delivery** — Git, Docker, GitHub Actions, Cloudflare Pages, GitHub Pages<br>
+**Product** — React, Vite, Progressive Web Apps, Phaser
 
 <br>
 
-```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│   Write code for humans, not just machines. │
-│                                             │
-│   Build systems that are easy to understand │
-│   maintain, test and evolve.                │
-│                                             │
-└─────────────────────────────────────────────┘
-```
+## How I work
 
----
-
-# 💡 Developer Philosophy
-
-<div align="center">
-
-### `Clean code is not about writing less code.`
-
-### `It's about writing code that is easier to understand, maintain and evolve.`
+- **Contracts first.** I decide on validation, error formats and status codes before I write the handlers.
+- **Tests that guard behaviour.** I test the rules that would cost money or trust if they broke, such as balances, ownership and save data.
+- **Decisions written down.** I keep architecture decision records and changelogs so the reasoning lasts longer than the code.
+- **AI-assisted, human-owned.** I use Claude and ChatGPT to support implementation, architecture exploration, documentation, testing and debugging. The product and technical decisions are mine, and I review, test and validate everything that reaches the codebase.
 
 <br>
 
-### ⚡ Build
-
-### 🧠 Learn
-
-### 🔁 Improve
-
-### 🚀 Repeat
-
-</div>
-
----
-
-# 🌍 Languages
-
-<div align="center">
-
-|   🌎 Language   |            📊 Level            |
-| :-------------: | :----------------------------: |
-| 🇧🇷 Portuguese |             Native             |
-|   🇬🇧 English  | Intermediate — Improving Daily |
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/vitordutramelo">
-<img src="https://img.shields.io/badge/LinkedIn-Vitor%20Dutra%20Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:vitordutra1125@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-vitordutra1125%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/VitorDutraMelo">
-<img src="https://img.shields.io/badge/GitHub-VitorDutraMelo-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-### 💻 Code. Learn. Build. Improve.
-
-<br>
-
-### 🚀 Let's build something great.
-
-</div>
-
+<p align="center"><sub>Vitor Dutra Melo · London, United Kingdom</sub></p>
