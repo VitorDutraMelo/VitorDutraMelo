@@ -1,41 +1,50 @@
 # Profile identity
 
-A small, quiet system for this profile and the project READMEs it links to.
+A quiet, technical system for this profile. Backend engineering leads; products sit on top of it.
 
 ## Idea
 
-**Reliable systems underneath. Thoughtful products on top.**
-The banner shows three planes — data, service and product — joined by a single request line. A tiny pixel cabin on the top plane nods to THE VILAGE without reusing its artwork.
+**Reliable backend systems, and the real products that run on them.**
+
+The hero is a live request trace: a request leaves the client, passes the API, is authenticated, reaches the domain rules and is committed to PostgreSQL, then the response returns. The same metaphor carries through the "How I build" pipeline, where six stages light up in order.
 
 ## Palette
 
 | Role | Dark mode | Light mode |
 |---|---|---|
-| Background | `#0F141A` | `#F7F4EE` |
-| Panel | `#151C24` | `#EFEAE1` |
-| Lines | `#2A3441` | `#D6CFC3` |
-| Text | `#EDE7DD` | `#1B2128` |
-| Muted text | `#8A96A3` | `#5E6873` |
-| Ember (accent) | `#E8913A` | `#B9621C` |
-| Moss (status) | `#7DB38A` | `#3E7A4E` |
+| Background (gradient) | `#070B11` → `#0D1520` | `#FBFBF8` → `#F1F4F7` |
+| Panel | `#0F1A27` | `#FFFFFF` |
+| Lines and grid | `#24364A` / `#1B2634` | `#C9D4DF` / `#E1E7EE` |
+| Text | `#E6EDF3` | `#0F172A` |
+| Muted text | `#8796A8` | `#526070` |
+| Accent (requests) | `#3DD6F5` | `#0891B2` |
+| Secondary (data) | `#8B9CFF` | `#4F46E5` |
+| Success (responses) | `#34D399` | `#059669` |
 
 ## Typography
 
-- **Headings and body:** the system sans-serif stack (San Francisco, Segoe UI, Helvetica, Arial).
-- **Labels and metadata:** the system monospace stack, in capitals with wide letter-spacing.
+- **Headings and body:** the system sans-serif stack.
+- **Labels, chips and traces:** the system monospace stack.
 
-Only system fonts are used, because GitHub renders README SVGs as images and does not load web fonts.
+Only system fonts are used, because GitHub shows README SVGs as images and does not load web fonts.
 
-## Rules
+## Motion
 
-- Every image lives in this repository. No third-party badge, counter or typing services.
-- One accent colour per view. Ember marks the important thing; everything else stays neutral.
-- No emoji in headings. Plain words, British English.
+- SMIL animation inside the SVGs, so no scripts and no third-party services are needed.
+- Slow loops (4.8 s for the request trace, 9 s for the pipeline, 6 s for dividers) that read as alive rather than busy.
+- Motion always means something: packets are requests and responses, and lit stages are work in progress.
 
-## Regenerating the banners
+## Assets
+
+| File | Purpose |
+|---|---|
+| `assets/brand/hero-{dark,light}.svg` | Animated hero with the request trace |
+| `assets/brand/pipeline-{dark,light}.svg` | Animated "How I build" stages |
+| `assets/brand/divider-{dark,light}.svg` | Animated section rule |
+| `output` branch: `snake-{dark,light}.svg` | Contribution snake, regenerated daily by `.github/workflows/snake.yml` |
+
+Regenerate the brand SVGs with:
 
 ```bash
-python3 tools/make_banner.py assets/brand
+python3 tools/make_assets.py assets/brand
 ```
-
-This writes `banner-dark.svg` and `banner-light.svg`. The README picks the right one with `prefers-color-scheme`.
