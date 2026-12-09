@@ -385,7 +385,7 @@ SANS = "-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-seri
 
 def card(slug, icon, cols, title, line, chips, idx):
     W, H = 600, 300
-    p = 7
+    p = 6
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">',
          f'<title id="t">{title.title()}: {line}. {", ".join(chips)}.</title>'.replace('&', 'and'),
          f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{cols[0]}"/><stop offset="1" stop-color="{cols[1]}"/></linearGradient>'
@@ -397,17 +397,17 @@ def card(slug, icon, cols, title, line, chips, idx):
          # shine sweep
          f'<rect x="-200" y="-50" width="80" height="{H+100}" fill="#FFFFFF" opacity="0.10" transform="skewX(-20)"><animate attributeName="x" values="-200;{W+200}" dur="5s" begin="{idx*0.7:.1f}s" repeatCount="indefinite"/></rect>',
          # big icon on the right
-         anim_icon(icon, 330 if icon in ('chain', 'cup') else 400, 80, p),
+         anim_icon(icon, 340 if icon in ('chain', 'cup') else 420, 122, p),
          # title + line
          ptext(title, 30, 34, 4 if len(title) < 16 else 3, "#FFFFFF", shadow="#00000055"),
-         f'<text x="30" y="{100 if len(title) < 16 else 92}" font-family="{SANS}" font-size="20" font-weight="600" fill="#FFFFFF" opacity="0.92">{line}</text>',
+         f'<text x="30" y="{100 if len(title) < 16 else 92}" font-family="{SANS}" font-size="24" font-weight="700" fill="#FFFFFF" opacity="0.95">{line}</text>',
          ]
-    y = 220
+    y = 236
     x = 30
     for c in chips:
-        w = len(c) * 8.6 + 22
-        o.append(f'<rect x="{x}" y="{y}" width="{w:.0f}" height="30" rx="15" fill="#FFFFFF" opacity="0.18"/>')
-        o.append(f'<text x="{x+11}" y="{y+20}" font-family="{SANS}" font-size="14" font-weight="600" fill="#FFFFFF">{c}</text>')
+        w = len(c) * 11 + 26
+        o.append(f'<rect x="{x}" y="{y}" width="{w:.0f}" height="38" rx="19" fill="#000000" opacity="0.22"/>')
+        o.append(f'<text x="{x+13}" y="{y+26}" font-family="{SANS}" font-size="18" font-weight="700" fill="#FFFFFF">{c}</text>')
         x += w + 8
     # arrow
     o.append(f'<g>{ptext(">", W-50, 34, 3, "#FFFFFF")}<animateTransform attributeName="transform" type="translate" values="0 0;6 0;0 0" dur="1.4s" repeatCount="indefinite"/></g>')
