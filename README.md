@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/vitordutramelo"><img src="https://img.shields.io/badge/LinkedIn-Vitor%20Dutra%20Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:vitordutra1125@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-E0533D?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based%20in-London%2C%20UK-5B3A9E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in London, UK">
-  <a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/THE%20VILAGE-Official%20website-C9781A?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white" alt="THE VILAGE official website"></a>
+  <a href="https://thevilage.net"><img src="https://img.shields.io/badge/THE%20VILAGE-Official%20website-C9781A?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white" alt="THE VILAGE official website"></a>
 </p>
 
 <p align="center">
@@ -53,9 +53,9 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://the-vilage-website.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-vilage-dark.svg"><img src="assets/brand/product-vilage-light.svg" alt="THE VILAGE: indie game in development. Real-life habits become quests that grow a village. 1,815 tests, 74 ADRs, offline PWA." width="100%"></picture></a>
+<a href="https://thevilage.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-vilage-dark.svg"><img src="assets/brand/product-vilage-light.svg" alt="THE VILAGE: indie game in development. Real-life habits become quests that grow a village. 1,815 tests, 74 ADRs, offline PWA." width="100%"></picture></a>
 <p align="center">
-<a href="https://the-vilage-website.pages.dev"><img src="https://img.shields.io/badge/🌐%20Official%20website-B7791F?style=flat-square" alt="Official website"></a>
+<a href="https://thevilage.net"><img src="https://img.shields.io/badge/🌐%20Official%20website-B7791F?style=flat-square" alt="Official website"></a>
 <a href="https://github.com/VitorDutraMelo/the-vilage-showcase"><img src="https://img.shields.io/badge/📦%20Showcase-1F2937?style=flat-square" alt="Product showcase"></a>
 <a href="https://www.instagram.com/thevilagegame/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
