@@ -61,10 +61,9 @@
 </p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/VitorDutraMelo/focus-coffee"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-focus-coffee-dark.svg"><img src="assets/brand/product-focus-coffee-light.svg" alt="Focus Coffee: cosy productivity app with a Pomodoro and focus timer, personalisation and rewards. Web version live, Android in testing, monetisation in preparation. 227 tests." width="100%"></picture></a>
+<a href="https://focus-coffee.vitordutra1125.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand/product-focus-coffee-dark.svg"><img src="assets/brand/product-focus-coffee-light.svg" alt="Focus Coffee: cosy productivity app with a Pomodoro and focus timer, personalisation and rewards. Web version live, Android in testing, monetisation in preparation. 227 tests." width="100%"></picture></a>
 <p align="center">
-<a href="https://github.com/VitorDutraMelo/focus-coffee"><img src="https://img.shields.io/badge/☕%20Repository-1A8CFF?style=flat-square" alt="Focus Coffee repository"></a>
-<img src="https://img.shields.io/badge/Web-live-4FA85A?style=flat-square" alt="Web version live">
+<a href="https://focus-coffee.vitordutra1125.workers.dev/"><img src="https://img.shields.io/badge/☕%20Open%20the%20web%20app-1A8CFF?style=flat-square" alt="Open the Focus Coffee web app"></a>
 <img src="https://img.shields.io/badge/Android-in%20testing-F5B82E?style=flat-square" alt="Android in testing">
 </p>
 </td>
